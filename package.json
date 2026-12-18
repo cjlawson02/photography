@@ -34,7 +34,7 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.3",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^7.0.0",
     "@hookform/resolvers": "^7.0.0",
     "@paralleldrive/cuid2": "^3.3.0",
